@@ -6,6 +6,10 @@ A team data management project for **BANA 279: Business Data Management** (UC Ir
 
 Citi Bike is New York City's bike-share system. **Who rides, when and where, and which stations need more docks or more bikes moved in the morning?**
 
+![Rides per month, 2013-2018: ridership is seasonal and casual riders are the swing](chart_seasonality_slide.png)
+
+*One of my slides: monthly rides by rider type, written in SQL (query U1).*
+
 ## Data
 
 Google BigQuery's free public dataset `bigquery-public-data.new_york_citibike`:
@@ -49,3 +53,5 @@ SQL · Google BigQuery · database design (ERD, 3NF) · Excel · PowerPoint
 ## Team
 
 Crescent Zhang · Evan Lerman · Khushboo Sinha · Wendy Gonzalez
+
+**My part:** the dependency analysis and 3NF normalization (database design), and the rider analysis queries U1–U3 (seasonality, time of day, ride length).
